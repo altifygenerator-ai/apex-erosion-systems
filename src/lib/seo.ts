@@ -1,6 +1,6 @@
 import { siteData } from "@/data/site";
 
-export const siteUrl = "https://apexerosionsystems.com";
+export const siteUrl = "https://www.apexerosionsystems.com";
 export const siteName = siteData.name;
 export const defaultOgImage = `${siteUrl}/og-image.jpg`;
 export const primarySchemaImage = `${siteUrl}/images/apex/gallery-17.jpg`;

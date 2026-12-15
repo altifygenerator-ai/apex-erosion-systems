@@ -1,6 +1,6 @@
 // src/app/page.tsx
 
-import Script from "next/script";
+
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import TrustStrip from "@/components/TrustStrip";
@@ -20,10 +20,9 @@ import { homePageSchema } from "@/lib/seo";
 export default function Home() {
   return (
     <>
-      <Script
+      <script
         id="home-page-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(homePageSchema),
         }}

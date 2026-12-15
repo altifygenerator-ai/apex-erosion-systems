@@ -1,7 +1,7 @@
 // src/app/gallery/page.tsx
 
 import type { Metadata } from "next";
-import Script from "next/script";
+
 import Header from "@/components/Header";
 import FullGallery from "@/components/FullGallery";
 import Footer from "@/components/Footer";
@@ -47,10 +47,9 @@ export const metadata: Metadata = {
 export default function GalleryPage() {
   return (
     <>
-      <Script
+      <script
         id="gallery-page-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(galleryPageSchema),
         }}
